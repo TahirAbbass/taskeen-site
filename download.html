@@ -17,11 +17,11 @@ h2{margin-top:2.5rem}small{color:#555}
 <body>
 <p><a href="index.html">Taskeen</a></p>
 <svg width="72" height="72" role="img" aria-label="Taskeen's logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#00695C"/><path d="M112 240C134 308 176 354 224 354C292 354 350 278 400 186" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="50"/><circle cx="196" cy="174" r="31" fill="#fff"/><circle cx="282" cy="174" r="31" fill="#fff"/></svg>
-<h1>Download Taskeen 0.86.0</h1>
+<h1>Download Taskeen 0.86.1</h1>
 <p>From 31 December 2026. It is free. <a href="#windows">Windows</a> · <a href="#linux">Debian and Ubuntu</a> · <a href="#android">Android</a></p>
 
 <h2 id="windows">Windows 10 and 11</h2>
-<p><a class="get" href="https://github.com/TahirAbbass/taskeen-site/releases/download/v0.86.0/Taskeen-0.86.0.msi">Download for Windows</a> <small>77 MB, 64-bit</small></p>
+<p><a class="get" href="https://github.com/TahirAbbass/taskeen-site/releases/download/v0.86.1/Taskeen-0.86.1.msi">Download for Windows</a> <small>77 MB, 64-bit</small></p>
 <ol>
 <li>Open the file you downloaded. It needs no administrator rights.</li>
 <li>If Windows says "Windows protected your PC", choose <strong>More info</strong>, then <strong>Run anyway</strong>. Windows shows this for installers whose maker hasn't bought a certificate. If you want to be sure that you have the right file, compare its <a href="#check">checksum</a> first.</li>
@@ -31,19 +31,19 @@ h2{margin-top:2.5rem}small{color:#555}
 <strong>Remove it:</strong> Windows Settings › Apps. Your lists stay in <code>%LOCALAPPDATA%\Taskeen</code>; delete that folder if you don't want them any more.</p>
 
 <h2 id="linux">Debian and Ubuntu</h2>
-<p><a class="get" href="https://github.com/TahirAbbass/taskeen-site/releases/download/v0.86.0/Taskeen-0.86.0.deb">Download for Debian and Ubuntu</a> <small>70 MB, 64-bit (Intel or AMD)</small></p>
+<p><a class="get" href="https://github.com/TahirAbbass/taskeen-site/releases/download/v0.86.1/Taskeen-0.86.1.deb">Download for Debian and Ubuntu</a> <small>70 MB, 64-bit (Intel or AMD)</small></p>
 <p>For Ubuntu 22.04 or newer, Debian 12 or newer, and systems made from them, such as Linux Mint.</p>
 <ol>
 <li>Open a terminal in the folder with the file, mostly <code>cd ~/Downloads</code>.</li>
 <li>Install it, with the <code>./</code> in front:
-<pre><code>sudo apt install ./Taskeen-0.86.0.deb</code></pre></li>
+<pre><code>sudo apt install ./Taskeen-0.86.1.deb</code></pre></li>
 <li>Start <em>Taskeen</em> from your applications.</li>
 </ol>
 <p><strong>A newer version:</strong> the same command with the new file. Your lists stay.<br>
 <strong>Remove it:</strong> <code>sudo apt remove taskeen</code>. Your lists stay in <code>~/.local/share/taskeen</code>; delete that folder if you don't want them any more.</p>
 
 <h2 id="android">Android 11 or newer</h2>
-<p><a class="get" href="https://github.com/TahirAbbass/taskeen-site/releases/download/v0.86.0/Taskeen-0.86.0.apk">Download for Android</a> <small>7 MB</small></p>
+<p><a class="get" href="https://github.com/TahirAbbass/taskeen-site/releases/download/v0.86.1/Taskeen-0.86.1.apk">Download for Android</a> <small>7 MB</small></p>
 <ol>
 <li>Open the file you downloaded.</li>
 <li>Android asks whether your browser may install apps: allow it, go back, and choose <strong>Install</strong>. You can take that permission away again afterwards.</li>
@@ -55,21 +55,17 @@ h2{margin-top:2.5rem}small{color:#555}
 
 <h2>What is new</h2>
 <ul>
-<li>A new logo.</li>
-<li>Home says when sync is off or needs you.</li>
-<li>A dragged item stays under your finger, in long lists and while the list syncs.</li>
-<li>Your Google sign-in is encrypted on Windows.</li>
-<li>Settings shows which Google account you use, and where your lists are kept.</li>
-<li>Starting is easier: bring your lists back from Drive or from a file.</li>
+<li>Windows and Linux: saving a backup to a file, or opening one, could close the app with an error. Your lists were not harmed. It works now.</li>
+<li>Windows and Linux: if something goes wrong in the window, the app says so in plain words and lets you copy what you typed.</li>
 </ul>
 
 <h2 id="check">Is it the right file?</h2>
 <p>Each file has a checksum (SHA-256). It is the same only when the file is complete and unchanged.
-On Windows, in PowerShell: <code>Get-FileHash .\Taskeen-0.86.0.msi</code>. On Linux: <code>sha256sum Taskeen-0.86.0.deb</code>.</p>
+On Windows, in PowerShell: <code>Get-FileHash .\Taskeen-0.86.1.msi</code>. On Linux: <code>sha256sum Taskeen-0.86.1.deb</code>.</p>
 <ul>
-<li>Windows: <code>b122cc9921834f7412a1e80951fca1fd0a1322ef18cfa6aab39d5ae4eb48ad05</code></li>
-<li>Debian and Ubuntu: <code>96fbe55fbff7cbc27b918dd92ebaab227157ff4b3611310f9b0117b736d12519</code></li>
-<li>Android: <code>f63ea43eab145b148d176fc28b9ab111870fd5a4405684a04296ad15f434a604</code></li>
+<li>Windows: <code>cddb24a1e5ead4906775a97c3736a52156d25ec5959788073abffaf1ae04936b</code></li>
+<li>Debian and Ubuntu: <code>f6960445b22b57f48b55c01fa48dab2a82e4c1910a2b09be8be1d36cae683eaa</code></li>
+<li>Android: <code>20e891aadbba383a2ac01e4ac71f467ec627715b07a510ee811ccec215753d92</code></li>
 </ul>
 
 <p><a href="https://github.com/TahirAbbass/taskeen-site/releases">All versions</a> · <a href="privacy.html">Privacy policy</a> · Contact: <a href="mailto:itminanapps@gmail.com">itminanapps@gmail.com</a></p>
