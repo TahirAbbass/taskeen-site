@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download Taskeen</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%2300695C'/%3E%3Cpath d='M112 240C134 308 176 354 224 354C292 354 350 278 400 186' fill='none' stroke='%23fff' stroke-linecap='round' stroke-width='50'/%3E%3Ccircle cx='196' cy='174' r='31' fill='%23fff'/%3E%3Ccircle cx='282' cy='174' r='31' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+body{font-family:system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem;line-height:1.6}
+.get{display:inline-block;padding:.6rem 1rem;border-radius:.5rem;background:#1f5f4f;color:#fff;text-decoration:none;font-weight:600}
+code{background:#eee;padding:.1rem .3rem;border-radius:.2rem;overflow-wrap:anywhere}
+pre{background:#eee;padding:.7rem;border-radius:.3rem;overflow-x:auto}pre code{padding:0}
+h2{margin-top:2.5rem}small{color:#555}
+@media (prefers-color-scheme:dark){body{background:#161816;color:#e6e6e6}a{color:#8fd3c0}.get{color:#fff}code,pre{background:#2a2d2b}small{color:#aaa}}
+</style>
+</head>
+<body>
+<p><a href="index.html">Taskeen</a></p>
+<svg width="72" height="72" role="img" aria-label="Taskeen's logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#00695C"/><path d="M112 240C134 308 176 354 224 354C292 354 350 278 400 186" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="50"/><circle cx="196" cy="174" r="31" fill="#fff"/><circle cx="282" cy="174" r="31" fill="#fff"/></svg>
+<h1>Download Taskeen 0.86.0</h1>
+<p>From 31 December 2026. It is free. <a href="#windows">Windows</a> · <a href="#linux">Debian and Ubuntu</a> · <a href="#android">Android</a></p>
+
+<h2 id="windows">Windows 10 and 11</h2>
+<p><a class="get" href="https://github.com/TahirAbbass/taskeen-site/releases/download/v0.86.0/Taskeen-0.86.0.msi">Download for Windows</a> <small>77 MB, 64-bit</small></p>
+<ol>
+<li>Open the file you downloaded. It needs no administrator rights.</li>
+<li>If Windows says "Windows protected your PC", choose <strong>More info</strong>, then <strong>Run anyway</strong>. Windows shows this for installers whose maker hasn't bought a certificate. If you want to be sure that you have the right file, compare its <a href="#check">checksum</a> first.</li>
+<li>Start <em>Taskeen</em> from the Start menu.</li>
+</ol>
+<p><strong>A newer version:</strong> close Taskeen and open the new file. Your lists stay.<br>
+<strong>Remove it:</strong> Windows Settings › Apps. Your lists stay in <code>%LOCALAPPDATA%\Taskeen</code>; delete that folder if you don't want them any more.</p>
+
+<h2 id="linux">Debian and Ubuntu</h2>
+<p><a class="get" href="https://github.com/TahirAbbass/taskeen-site/releases/download/v0.86.0/Taskeen-0.86.0.deb">Download for Debian and Ubuntu</a> <small>70 MB, 64-bit (Intel or AMD)</small></p>
+<p>For Ubuntu 22.04 or newer, Debian 12 or newer, and systems made from them, such as Linux Mint.</p>
+<ol>
+<li>Open a terminal in the folder with the file, mostly <code>cd ~/Downloads</code>.</li>
+<li>Install it, with the <code>./</code> in front:
+<pre><code>sudo apt install ./Taskeen-0.86.0.deb</code></pre></li>
+<li>Start <em>Taskeen</em> from your applications.</li>
+</ol>
+<p><strong>A newer version:</strong> the same command with the new file. Your lists stay.<br>
+<strong>Remove it:</strong> <code>sudo apt remove taskeen</code>. Your lists stay in <code>~/.local/share/taskeen</code>; delete that folder if you don't want them any more.</p>
+
+<h2 id="android">Android 11 or newer</h2>
+<p><a class="get" href="https://github.com/TahirAbbass/taskeen-site/releases/download/v0.86.0/Taskeen-0.86.0.apk">Download for Android</a> <small>7 MB</small></p>
+<ol>
+<li>Open the file you downloaded.</li>
+<li>Android asks whether your browser may install apps: allow it, go back, and choose <strong>Install</strong>. You can take that permission away again afterwards.</li>
+</ol>
+<p><strong>A newer version:</strong> the same with the new file; your lists stay. <strong>Don't uninstall the old one first:</strong> on a phone that deletes the lists, unless they are synced or in a backup file elsewhere.</p>
+
+<h2 id="sync">Phone and computer together</h2>
+<p>On each device: ⋮ › Settings › Sync, and sign in with the same Google account. Without that your lists stay on the device; ⋮ › Settings › Backup &amp; restore makes a file you can keep or take along.</p>
+
+<h2>What is new</h2>
+<ul>
+<li>A new logo.</li>
+<li>Home says when sync is off or needs you.</li>
+<li>A dragged item stays under your finger, in long lists and while the list syncs.</li>
+<li>Your Google sign-in is encrypted on Windows.</li>
+<li>Settings shows which Google account you use, and where your lists are kept.</li>
+<li>Starting is easier: bring your lists back from Drive or from a file.</li>
+</ul>
+
+<h2 id="check">Is it the right file?</h2>
+<p>Each file has a checksum (SHA-256). It is the same only when the file is complete and unchanged.
+On Windows, in PowerShell: <code>Get-FileHash .\Taskeen-0.86.0.msi</code>. On Linux: <code>sha256sum Taskeen-0.86.0.deb</code>.</p>
+<ul>
+<li>Windows: <code>b122cc9921834f7412a1e80951fca1fd0a1322ef18cfa6aab39d5ae4eb48ad05</code></li>
+<li>Debian and Ubuntu: <code>96fbe55fbff7cbc27b918dd92ebaab227157ff4b3611310f9b0117b736d12519</code></li>
+<li>Android: <code>f63ea43eab145b148d176fc28b9ab111870fd5a4405684a04296ad15f434a604</code></li>
+</ul>
+
+<p><a href="https://github.com/TahirAbbass/taskeen-site/releases">All versions</a> · <a href="privacy.html">Privacy policy</a> · Contact: <a href="mailto:itminanapps@gmail.com">itminanapps@gmail.com</a></p>
+</body>
+</html>
